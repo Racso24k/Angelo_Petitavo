@@ -17,10 +17,12 @@ import {DuplicateFormComponent} from './Foodchain/components/duplicate-form/dupl
 import {DashboardComponent} from './Foodchain/pages/dashboard/dashboard.component';
 import {AuthorizeStepComponent} from './Foodchain/components/steps/authorize-step/authorize-step.component';
 import {DeleteBatchComponent} from './Foodchain/components/delete-batch/delete-batch.component';
+import {SignInComponent} from './Foodchain/iam/pages/sign-in/sign-in.component';
+import {SignUpComponent} from './Foodchain/iam/pages/sign-up/sign-up.component';
 export const routes: Routes = [
 
-  { path: 'login', component: LoginComponent },
-  { path: 'register', component: RegisterLoginComponent },
+  { path: 'login', component: SignInComponent },
+  { path: 'register', component: SignUpComponent },
   { path: 'recover-password', component: RecoverLoginComponent },
   { path: '', redirectTo: '/login', pathMatch: 'full' },
   { path: 'sidenav', component: SidenavComponent, children: [
